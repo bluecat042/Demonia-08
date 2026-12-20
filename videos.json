@@ -1,0 +1,6 @@
+[
+  {"title": "Free Video 1", "link": "FREE_VIDEO_1_LINK.mp4", "type": "free"},
+  {"title": "Free Video 2", "link": "FREE_VIDEO_2_LINK.mp4", "type": "free"},
+  {"title": "VIP Video 1", "link": "VIP_VIDEO_1_LINK.mp4", "type": "vip"},
+  {"title": "VIP Video 2", "link": "VIP_VIDEO_2_LINK.mp4", "type": "vip"}
+]
