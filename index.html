@@ -149,6 +149,11 @@ function filterCat(cat,btn){ document.querySelectorAll('.tabs button').forEach(b
 function requestVideo(){ window.open("https://wa.me/2348144242140?text="+encodeURIComponent("Hi DEMONIA, I want to request a video. I am VIP: "+isVIP),"_blank"); }
 updateUI();
 if(!user){ setTimeout(openRegister,800); }
+  <p id="download-msg"></p>
+<script>
+function showDownload() {
+  document.getElementById("download-msg").innerText = "File starting download...";
+}
 </script>
 </body>
 </html>
