@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DEMONIA 999 - Keypad</title>
+</head>
+<body style="background:black;color:white;text-align:center;font-family:Arial;padding:10px;">
+
+<h1 style="color:red;">DEMONIA 999 👹</h1>
+<p>Keypad Version</p>
+
+<div id="loginBox">
+<h2>WELCOME</h2>
+<button onclick="showReg()" style="padding:12px 20px;background:red;color:white;font-size:18px;">REGISTER</button>
+<button onclick="showLogin()" style="padding:12px 20px;background:white;font-size:18px;">LOGIN</button>
+
+<div id="regForm" style="margin-top:15px;">
+<p>New User? Register</p>
+<input id="regNick" type="text" placeholder="Your Nickname" style="padding:12px;width:80%;text-align:center;font-size:18px;">
+<br><br>
+<input id="regPass" type="password" placeholder="Create Password" style="padding:12px;width:80%;text-align:center;font-size:18px;">
+<br><br>
+<button onclick="doRegister()" style="padding:12px 25px;background:red;color:white;font-size:18px;">REGISTER</button>
+</div>
+
+<div id="loginForm" style="display:none;margin-top:15px;">
+<p>Old User? Login</p>
+<input id="loginPass" type="password" placeholder="Enter Your Password" style="padding:12px;width:80%;text-align:center;font-size:18px;">
+<br><br>
+<button onclick="doLogin()" style="padding:12px 25px;background:white;font-size:18px;">LOGIN</button>
+</div>
+<p id="msg" style="color:yellow;"></p>
+</div>
+
+<div id="main" style="display:none;">
+<p id="welcome" style="color:yellow;"></p>
+<h2>🎬 FREE VIDEOS - 2 ONLY</h2>
+<p>1. Louis and His Alien</p>
+<a href="#" style="color:yellow;">▶ WATCH FREE</a>
+<br><br>
+<p>2. Monster Family</p>
+<a href="#" style="color:yellow;">▶ WATCH FREE</a>
+<hr>
+<h2 style="color:gold;">⭐ GO VIP - N500</h2>
+<p>Step 1: Pay N500</p>
+<p>Step 2: Send SMS receipt</p>
+<a href="sms:08144242140?body=Hello%20DEMONIA%2C%20I%20paid%20N500.%20My%20name%20is%20" style="display:block;background:green;color:white;padding:15px;font-size:20px;text-decoration:none;">SEND SMS RECEIPT</a>
+<br>
+<p>Step 3: I send you VIP CODE by SMS</p>
+<input id="code" type="text" placeholder="Enter VIP CODE" style="padding:12px;font-size:18px;text-align:center;width:80%;">
+<br><br>
+<button onclick="unlock()" style="padding:12px 25px;font-size:18px;background:gold;">UNLOCK VIP</button>
+<div id="vip" style="display:none;margin-top:20px;">
+<h2 style="color:gold;">🔓 VIP UNLOCKED!</h2>
+<p>VIP 1 - <a href="#" style="color:yellow;">▶ WATCH</a></p>
+<p>VIP 2 - <a href="#" style="color:yellow;">▶ WATCH</a></p>
+<p>VIP 3 - <a href="#" style="color:yellow;">▶ WATCH</a></p>
+<p>VIP 4 - <a href="#" style="color:yellow;">▶ WATCH</a></p>
+<p>VIP 5 - <a href="#" style="color:yellow;">▶ WATCH</a></p>
+<p>VIP 6 - <a href="#" style="color:yellow;">▶ WATCH</a></p>
+<p>VIP 7 - <a href="#" style="color:yellow;">▶ WATCH</a></p>
+<p>VIP 8 - <a href="#" style="color:yellow;">▶ WATCH</a></p>
+<p>VIP 9 - <a href="#" style="color:yellow;">▶ WATCH</a></p>
+<p>VIP 10 - <a href="#" style="color:yellow;">▶ WATCH</a></p>
+</div>
+</div>
+
+<script>
+function showReg(){ document.getElementById("regForm").style.display="block"; document.getElementById("loginForm").style.display="none"; }
+function showLogin(){ document.getElementById("regForm").style.display="none"; document.getElementById("loginForm").style.display="block"; }
+function openSite(nick){ document.getElementById("loginBox").style.display="none"; document.getElementById("main").style.display="block"; document.getElementById("welcome").innerHTML="Welcome, "+nick+"!"; }
+function doRegister(){
+  var n=document.getElementById("regNick").value;
+  var p=document.getElementById("regPass").value;
+  if(n==""||p==""){ alert("Type Nickname and Password"); return; }
+  localStorage.setItem("d_nick",n); localStorage.setItem("d_pass",p); localStorage.setItem("d_time",Date.now());
+  alert("Registered! Welcome "+n); openSite(n);
+}
+function doLogin(){
+  var p=document.getElementById("loginPass").value;
+  var savedPass=localStorage.getItem("d_pass"); var savedNick=localStorage.getItem("d_nick");
+  if(p==""){ alert("Type your Password"); return; }
+  if(p==savedPass){ localStorage.setItem("d_time",Date.now()); openSite(savedNick); }
+  else{ alert("Wrong password! Register first if you are new."); }
+}
+window.onload=function(){
+  var t=localStorage.getItem("d_time"); var nick=localStorage.getItem("d_nick");
+  if(t&&nick){ var days=(Date.now()-Number(t))/(1000*60*60*24); if(days<14){ openSite(nick); } else { localStorage.removeItem("d_time"); document.getElementById("msg").innerHTML="14 days passed. Please login again."; } }
+}
+function unlock(){
+  var c=document.getElementById("code").value;
+  if(c=="999VIP"){ document.getElementById("vip").style.display="block"; alert("Welcome to VIP!"); }
+  else{ alert("Wrong code. Pay N500 and send SMS first."); }
+}
+</script>
+</body>
+</html>
