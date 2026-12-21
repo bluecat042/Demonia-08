@@ -170,6 +170,7 @@ let dlCount = parseInt(localStorage.getItem('demonia999_dl')||'0');
 let FREE_LIMIT = 20;
 let pendingVipCode = '';
 function updateUI(){
+    document.getElementById('welcomeName').innerText = user ? 'Welcome ' + user + ' 👹' : '';
   document.getElementById('vipStatus').innerText = isVIP ? 'Status: 👑 VIP ACTIVE - Unlimited Downloads - 480p, 1080p & 4K Unlocked' : 'Status: FREE USER - 360p Only - 20 Downloads Only';
   if(user) document.getElementById('userBtn').innerText = 'Hi, ' + user;
   document.getElementById('favCount').innerText = '❤️ My Favorites: ' + favs;
