@@ -138,6 +138,15 @@ function doLogin(){
   let savedPass=localStorage.getItem('demonia999_pass');
   if(!savedPass){ alert('No account yet. Press REGISTER first'); showRegisterTab(); return; }
   if(p===savedPass){
+    closeModal();
+    updateUI();
+    alert('Welcome ' + user + '! You are inside DEMONIA 👹');
+  } else { alert('❌ Wrong password'); }
+}
+  let p=document.getElementById('loginPass').value.trim();
+  let savedPass=localStorage.getItem('demonia999_pass');
+  if(!savedPass){ alert('No account yet. Press REGISTER first'); showRegisterTab(); return; }
+  if(p===savedPass){
     document.getElementById('loginMsg').innerText = '✅ Correct! Now press ENTER';
     document.getElementById('loginEnterBtn').style.display='block';
   } else { alert('❌ Wrong password'); }
