@@ -1,1 +1,400 @@
-
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEMONIA 999 - All Videos</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#0a0a0a;color:#fff}
+header{background:#000;padding:14px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:20;border-bottom:2px solid #ff004c}
+header h1{color:#FFD700;font-size:21px}
+header button{background:#FFD700;border:none;padding:8px 14px;border-radius:20px;font-weight:bold;cursor:pointer}
+.hero{padding:22px;text-align:center;background:linear-gradient(180deg,#2b000a,#0a0a0a)}
+.hero h2{font-size:26px;line-height:1.2}
+.hero p{color:#aaa;font-size:12px;margin:7px 0}
+.search{padding:10px 15px}
+.search input{width:100%;padding:12px;border-radius:25px;border:none;background:#222;color:#fff;outline:none}
+.tabs{display:flex;gap:8px;padding:5px 15px;overflow-x:auto;scrollbar-width:none}
+.tabs button{white-space:nowrap;padding:9px 15px;border-radius:20px;border:1px solid #444;background:#222;color:#fff;cursor:pointer;font-size:13px}
+.tabs button.active{background:#ff004c}
+.section{padding:10px 15px 0;font-size:18px;font-weight:bold}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px 15px}
+@media(min-width:600px){.grid{grid-template-columns:1fr 1fr 1fr 1fr}}
+.card{background:#1a1a1a;border-radius:12px;overflow:hidden;border:1px solid #333}
+.card video{width:100%;height:140px;object-fit:cover;background:#000}
+.card .info{padding:10px}
+.card h3{font-size:14px;line-height:1.3}
+.card p{font-size:11px;color:#aaa;margin:4px 0}
+.badge{display:inline-block;padding:3px 8px;border-radius:10px;font-size:10px;font-weight:bold;margin-right:4px}
+.b-free{background:#1db954;color:#000}.b-vip{background:#FFD700;color:#000}.b-trend{background:#ff004c}.b-new{background:#00c6ff;color:#000}
+.quality{display:flex;gap:5px;margin:8px 0}
+.quality button{flex:1;padding:7px;border-radius:8px;border:1px solid #555;background:#222;color:#fff;font-size:11px;cursor:pointer}
+.quality button.active{background:#FFD700;color:#000}
+.card button.download{width:100%;padding:10px;border:none;border-radius:20px;font-weight:bold;cursor:pointer;margin-top:2px}
+.btn-green{background:#1db954}.btn-gold{background:#FFD700}
+.fav{width:100%;background:#222;color:#fff;border:none;padding:7px;border-radius:15px;margin-top:6px;cursor:pointer;font-size:12px}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.95);z-index:100;justify-content:center;align-items:center;padding:20px}
+.modal-box{background:#1a1a1a;width:100%;max-width:380px;padding:25px;border-radius:20px;text-align:center;border:2px solid #FFD700}
+.modal-box input{width:100%;padding:12px;border-radius:10px;border:none;background:#222;color:#fff;margin:6px 0;outline:none}
+.modal-box button{width:100%;padding:12px;border:none;border-radius:20px;font-weight:bold;margin-top:8px;cursor:pointer}
+.vip-banner{background:linear-gradient(90deg,#6a00ff,#ff004c,#FFD700);margin:15px;padding:18px;border-radius:20px;text-align:center}
+</style>
+</head>
+<body>
+<header><h1>DEMONIA 999 👹</h1><button onclick="document.getElementById('registerModal').style.display='flex';document.getElementById('registerTab').style.display='block';document.getElementById('loginTab').style.display='none'" id="userBtn">Register</button></header>
+<div class="hero">
+<h2>🎬 Movies • Anime • Nollywood<br>K-Drama • Football • Music • Comedy</h2>
+<p>Register to download • FREE = 360p ONLY, 20 Downloads Only • VIP = 480p + 1080p + 4K, Unlimited</p>
+<p id="vipStatus" style="color:#FFD700;font-weight:bold">Status: FREE USER - 360p Only</p>
+<p id="dlCount" style="color:#fff;font-size:12px">⬇ Downloads Used: 0 / 20 - FREE</p>
+<p id="favCount" style="color:#fff;font-size:12px">❤️ My Favorites: 0</p>
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>DEMONIA 999 - All Videos</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box;font-family:Arial}
+body{background:#0a0a0a;color:#fff}
+header{background:#000;padding:14px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:20;border-bottom:2px solid #ff004c}
+header h1{color:#FFD700;font-size:21px}
+header button{background:#FFD700;border:none;padding:8px 14px;border-radius:20px;font-weight:bold;cursor:pointer}
+.hero{padding:22px;text-align:center;background:linear-gradient(180deg,#2b000a,#0a0a0a)}
+.hero h2{font-size:26px;line-height:1.2}
+.hero p{color:#aaa;font-size:12px;margin:7px 0}
+.search{padding:10px 15px}
+.search input{width:100%;padding:12px;border-radius:25px;border:none;background:#222;color:#fff;outline:none}
+.tabs{display:flex;gap:8px;padding:5px 15px;overflow-x:auto;scrollbar-width:none}
+.tabs button{white-space:nowrap;padding:9px 15px;border-radius:20px;border:1px solid #444;background:#222;color:#fff;cursor:pointer;font-size:13px}
+.tabs button.active{background:#ff004c}
+.section{padding:10px 15px 0;font-size:18px;font-weight:bold}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;padding:12px 15px}
+@media(min-width:600px){.grid{grid-template-columns:1fr 1fr 1fr 1fr}}
+.card{background:#1a1a1a;border-radius:12px;overflow:hidden;border:1px solid #333}
+.card video{width:100%;height:140px;object-fit:cover;background:#000}
+.card .info{padding:10px}
+.card h3{font-size:14px;line-height:1.3}
+.card p{font-size:11px;color:#aaa;margin:4px 0}
+.badge{display:inline-block;padding:3px 8px;border-radius:10px;font-size:10px;font-weight:bold;margin-right:4px}
+.b-free{background:#1db954;color:#000}.b-vip{background:#FFD700;color:#000}.b-trend{background:#ff004c}.b-new{background:#00c6ff;color:#000}
+.quality{display:flex;gap:5px;margin:8px 0}
+.quality button{flex:1;padding:7px;border-radius:8px;border:1px solid #555;background:#222;color:#fff;font-size:11px;cursor:pointer}
+.quality button.active{background:#FFD700;color:#000}
+.card button.download{width:100%;padding:10px;border:none;border-radius:20px;font-weight:bold;cursor:pointer;margin-top:2px}
+.btn-green{background:#1db954}.btn-gold{background:#FFD700}
+.fav{width:100%;background:#222;color:#fff;border:none;padding:7px;border-radius:15px;margin-top:6px;cursor:pointer;font-size:12px}
+.modal{display:none;position:fixed;inset:0;background:rgba(0,0,0,.95);z-index:100;justify-content:center;align-items:center;padding:20px}
+.modal-box{background:#1a1a1a;width:100%;max-width:380px;padding:25px;border-radius:20px;text-align:center;border:2px solid #FFD700}
+.modal-box input{width:100%;padding:12px;border-radius:10px;border:none;background:#222;color:#fff;margin:6px 0;outline:none}
+.modal-box button{width:100%;padding:12px;border:none;border-radius:20px;font-weight:bold;margin-top:8px;cursor:pointer}
+.vip-banner{background:linear-gradient(90deg,#6a00ff,#ff004c,#FFD700);margin:15px;padding:18px;border-radius:20px;text-align:center}
+</style>
+</head>
+<body>
+<header><h1>DEMONIA 999 👹</h1><button onclick="document.getElementById('registerModal').style.display='flex';document.getElementById('registerTab').style.display='block';document.getElementById('loginTab').style.display='none'" id="userBtn">Register</button></header>
+<div class="hero">
+<h2>🎬 Movies • Anime • Nollywood<br>K-Drama • Football • Music • Comedy</h2>
+<p>Register to download • FREE = 360p ONLY, 20 Downloads Only • VIP = 480p + 1080p + 4K, Unlimited</p>
+<p id="vipStatus" style="color:#FFD700;font-weight:bold">Status: FREE USER - 360p Only</p>
+<p id="dlCount" style="color:#fff;font-size:12px">⬇ Downloads Used: 0 / 20 - FREE</p>
+<p id="favCount" style="color:#fff;font-size:12px">❤️ My Favorites: 0</p>
+</div>
+<div class="vip-banner">
+<h3>👑 GO VIP - ₦1,000 ONLY</h3>
+<p style="font-size:12px">✅ Unlimited Downloads ✅ Unlock 480p, 1080p & 4K ✅ All Trending ✅ No Ads ✅ Request Any Video ✅ Early Access</p>
+<button onclick="showVip()" style="background:#FFD700;border:none;padding:12px;width:100%;border-radius:20px;font-weight:bold;margin-top:8px">Pay With SmartCash 8026884664</button>
+<button onclick="showVipCode()" style="background:white;border:none;padding:11px;width:100%;border-radius:20px;font-weight:bold;margin-top:8px">I Paid - Enter VIP Code</button>
+<div id="vipBox" style="display:none;margin-top:12px;background:#111;padding:15px;border-radius:15px">
+<p style="font-size:13px">Step 1: Send ₦1,000 to SmartCash <b>8026884664</b><br>Step 2: Send receipt on WhatsApp <b>08144242140</b><br>Step 3: Enter code below</p>
+<input id="vipCodeInput" placeholder="Enter VIP Code e.g DEMONIA-999" style="width:100%;padding:11px;border-radius:10px;border:none;background:#222;color:#fff;margin:8px 0">
+<button onclick="checkVipCode()" style="background:#00c853;color:white;border:none;padding:12px;width:100%;border-radius:20px;font-weight:bold">ENTER CODE</button>
+<p id="vipCodeMsg" style="font-size:13px;color:#FFD700;margin-top:8px"></p>
+<button id="vipEnterBtn" onclick="enterVip()" style="background:#FFD700;color:#000;border:none;padding:14px;width:100%;border-radius:20px;font-weight:bold;display:none;margin-top:8px">ENTER ➡️</button>
+</div>
+</div>
+<div class="search"><input id="searchInput" onkeyup="searchVideos()" placeholder="Search anything... e.g Anime, Nollywood, Ronaldo, K-Drama"></div>
+<div class="tabs">
+<button class="active" onclick="filterCat('all',this)">All 🔥</button>
+<button onclick="filterCat('trending',this)">🔥 Trending</button>
+<button onclick="filterCat('movies',this)">🎬 Movies</button>
+<button onclick="filterCat('anime',this)">💙 Anime</button>
+<button onclick="filterCat('cartoon',this)">🧒 Cartoons</button>
+<button onclick="filterCat('nollywood',this)">🇳🇬 Nollywood</button>
+<button onclick="filterCat('kdrama',this)">🇰🇷 K-Drama</button>
+<button onclick="filterCat('football',this)">⚽ Football</button>
+<button onclick="filterCat('music',this)">🎵 Music</button>
+<button onclick="filterCat('comedy',this)">😂 Comedy</button>
+<button onclick="filterCat('vip',this)">👑 VIP</button>
+</div>
+<div class="section">🔥 Trending This Week</div>
+<div class="grid" id="videoGrid">
+<div class="card video-card" data-cat="cartoon"><video controls poster="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800" src="https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"></video><div class="info"><h3>tegwolo - Trending cartoon</h3><p>cartoon• ⭐ 8.5 <span class="badge b-trend">TRENDING #1</span><span class="badge b-free">FREE 360p</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-green" onclick="dl(this,'Big Buck Bunny')">⬇ Download - 360p</button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+<div class="card video-card" data-cat="cartoon">=<iframe width="100%" height="220" src="https://www.youtube.com/embed/60an7LVUQY0" frameborder="0" allowfullscreen></iframe><div class="info"></h3>monster family - VIP cartoon</h3><p>cartoon • ⭐ 9.1 <span class="badge b-vip">VIP</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-gold" onclick="dlVIP(this,'Anime Dream')">🔒`<a href="monster family.mp4" download="Monster Family.mp4" onclick="showDownload()">VIP Download - 360p</a>` </button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+<div class="card video-card" data-cat="nollywood movies"><video controls poster="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=800" src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"></video><div class="info"><h3>Lagos Love - Nollywood</h3><p>Nollywood • Drama • ⭐ 8.2 <span class="badge b-new">NEW</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-green" onclick="dl(this,'Lagos Love')">⬇ Download - 360p</button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+<div class="card video-card" data-cat="kdrama vip"><video controls poster="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800" src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"></video><div class="info"><h3>Seoul Love Story - K-Drama</h3><p>K-Drama • Romance • ⭐ 9.0 <span class="badge b-vip">VIP</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-gold" onclick="dlVIP(this,'Seoul Love Story')">🔒 VIP Download - 360p</button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+<div class="card video-card" data-cat="football trending"><video controls poster="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=800" src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"></video><div class="info"><h3>Best Goals 2026 - Football Highlights</h3><p>Football • Highlights • ⭐ 9.3 <span class="badge b-trend">TRENDING</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-green" onclick="dl(this,'Best Goals 2026')">⬇ Download - 360p</button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+<div class="card video-card" data-cat="cartoon"><video controls poster="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=800" src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"></video><div class="info"><h3>Funny Cartoons For Kids</h3><p>Cartoon • Kids • ⭐ 8.0 <span class="badge b-free">FREE 360p</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-green" onclick="dl(this,'Funny Cartoons')">⬇ Download - 360p</button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+<div class="card video-card" data-cat="music trending"><video controls poster="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800" src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"></video><div class="info"><h3>Afrobeats Hits - Music Video</h3><p>Music • Afrobeats • ⭐ 8.8 <span class="badge b-trend">TRENDING</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-green" onclick="dl(this,'Afrobeats Hits')">⬇ Download - 360p</button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+<div class="card video-card" data-cat="comedy vip"><video controls poster="https://images.unsplash.com/photo-1527224538127-2104bb71c51b?w=800" src="https://storage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"></video><div class="info"><h3>Naija Comedy Skits - Best Of</h3><p>Comedy • Naija • ⭐ 8.9 <span class="badge b-vip">VIP</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-gold" onclick="dlVIP(this,'Naija Comedy')">🔒 VIP Download - 360p</button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+</div>
+<div style="background:#1a1a1a;margin:15px;padding:20px;border-radius:20px;text-align:center">
+<h3>🎬 Can't Find Your Video?</h3>
+<p style="color:#aaa;font-size:13px;margin:8px 0">VIP users can request any movie, anime, or series</p>
+<button onclick="requestVideo()" style="background:#FFD700;border:none;padding:12px 20px;border-radius:20px;font-weight:bold">📲 Request Video on WhatsApp 08144242140</button>
+</div>
+<p style="text-align:center;color:#777;font-size:11px;padding:20px">DEMONIA 999 © 2026 • Only upload videos you own or have permission to share.<br>Replace sample videos with your own videos.</p>
+<div class="modal" id="registerModal"><div class="modal-box"><h2>👹 DEMONIA 999</h2><p style="color:#aaa;font-size:12px">Register first or Login to enter</p>
+<div style="display:flex;gap:8px"><button style="background:#FFD700;flex:1" onclick="showRegisterTab()">REGISTER</button><button style="background:#ff004c;color:#fff;flex:1" onclick="showLoginTab()">LOGIN</button></div>
+<div id="registerTab">
+<p style="color:#aaa;font-size:12px;margin-top:10px">REGISTER - Username + Password only</p>
+<input id="regName" placeholder="Username">
+<input id="regPass" type="password" placeholder="Password">
+<button style="background:#FFD700" onclick="doRegister()">REGISTER</button>
+<p id="regMsg" style="font-size:12px;color:#FFD700"></p>
+<button id="regEnterBtn" style="background:#00c853;color:#fff;display:none" onclick="enterSite()">ENTER ➡️</button>
+</div>
+<div id="loginTab" style="display:none">
+<p style="color:#aaa;font-size:12px;margin-top:10px">LOGIN - Password only</p>
+<input id="loginPass" type="password" placeholder="Password">
+<button style="background:#ff004c;color:#fff" onclick="doLogin()">LOGIN</button>
+<p id="loginMsg" style="font-size:12px;color:#FFD700"></p>
+<button id="loginEnterBtn" style="background:#00c853;color:#fff;display:none" onclick="enterSite()">ENTER ➡️</button>
+</div>
+<button style="background:#222;color:white" onclick="closeModal()">Close</button></div></div>
+<script>
+let isVIP = localStorage.getItem('demonia999_vip') === 'yes';
+let user = localStorage.getItem('demonia999_user');
+let favs = parseInt(localStorage.getItem('demonia999_favs')||'0');
+let dlCount = parseInt(localStorage.getItem('demonia999_dl')||'0');
+let FREE_LIMIT = 20;
+let pendingVipCode = '';
+function updateUI(){
+  document.getElementById('vipStatus').innerText = isVIP ? 'Status: 👑 VIP ACTIVE - Unlimited Downloads - 480p, 1080p & 4K Unlocked' : 'Status: FREE USER - 360p Only - 20 Downloads Only';
+  if(user) document.getElementById('userBtn').innerText = 'Hi, ' + user;
+  document.getElementById('favCount').innerText = '❤️ My Favorites: ' + favs;
+  let dlEl = document.getElementById('dlCount');
+  if(dlEl) dlEl.innerText = isVIP ? '⬇ Downloads Used: ' + dlCount + ' - VIP Unlimited ♾️' : '⬇ Downloads Used: ' + dlCount + ' / 20 - FREE';
+}
+function openRegister(){ document.getElementById('registerModal').style.display='flex'; showRegisterTab(); }
+function closeModal(){ document.getElementById('registerModal').style.display='none'; }
+function showRegisterTab(){ document.getElementById('registerTab').style.display='block'; document.getElementById('loginTab').style.display='none'; }
+function showLoginTab(){ document.getElementById('loginTab').style.display='block'; document.getElementById('registerTab').style.display='none'; }
+function doRegister(){
+  let n=document.getElementById('regName').value.trim(); let p=document.getElementById('regPass').value.trim();
+  if(!n||!p){ alert('Enter username and password'); return; }
+  localStorage.setItem('demonia999_user',n); localStorage.setItem('demonia999_pass',p); user=n; updateUI();
+  document.getElementById('regMsg').innerText = '✅ Registered! Now press ENTER';
+  document.getElementById('regEnterBtn').style.display='block';
+}
+function doLogin(){
+  let p=document.getElementById('loginPass').value.trim();
+  let savedPass=localStorage.getItem('demonia999_pass');
+  if(!savedPass){ alert('No account yet. Press REGISTER first'); showRegisterTab(); return; }
+  if(p===savedPass){
+    closeModal();
+    updateUI();
+    alert('Welcome ' + user + '! You are inside DEMONIA 👹');
+  } else { alert('❌ Wrong password'); }
+}
+function enterSite(){
+  closeModal();
+  alert('Welcome '+(user||'Guest')+'! You are inside DEMONIA 👹');
+}
+function setQ(btn,q){
+  let card=btn.closest('.card'); card.querySelectorAll('.quality button').forEach(b=>b.classList.remove('active')); btn.classList.add('active');
+  let dlBtn=card.querySelector('.download'); let isVipBtn=dlBtn.innerText.includes('VIP');
+  let label = q;
+  if(!isVIP && q!=='360p'){ label = q + ' 🔒 VIP'; }
+  dlBtn.innerText=(isVipBtn?'🔒 VIP Download - ':'⬇ Download - ')+label;
+  if(!isVIP && q!=='360p'){ alert(q+' is VIP only. Pay ₦1,000 to SmartCash 8026884664 to unlock 480p, 1080p & 4K.'); showVip(); }
+}
+function checkLogin(){ if(!user){ alert('Please Register first'); openRegister(); return false; } return true; }
+function checkLimit(){
+  if(isVIP) return true;
+  if(dlCount >= FREE_LIMIT){ alert('You have used your 20 FREE downloads! Go VIP for Unlimited. Pay ₦1,000 to SmartCash 8026884664'); showVip(); return false; }
+  return true;
+}
+function dl(btn,name){
+  if(!checkLogin()) return;
+  if(!checkLimit()) return;
+  let qRaw=btn.closest('.card').querySelector('.quality button.active').innerText;
+  let q=qRaw.replace(' 🔒','').replace(' 🔒 VIP','').trim();
+  if(!isVIP && q!=='360p'){ alert(q+' is VIP only. Pay ₦1,000 to SmartCash 8026884664'); showVip(); return; }
+  dlCount++; localStorage.setItem('demonia999_dl',dlCount); updateUI();
+  let v=btn.closest('.card').querySelector('video'); let a=document.createElement('a'); a.href=v.src; a.download=name+'-'+q+'.mp4'; a.target='_blank'; a.click(); alert('Downloading '+name+' in '+q+' - '+(isVIP?'VIP Unlimited':'Left: '+(FREE_LIMIT-dlCount)+' free downloads'));
+}
+function dlVIP(btn,name){ if(!checkLogin()) return; if(!isVIP){ alert('VIP only. Pay ₦1,000 to SmartCash 8026884664'); showVip(); return; } dl(btn,name); }
+function showVip(){ document.getElementById('vipBox').style.display='block'; document.getElementById('vipBox').scrollIntoView({behavior:'smooth'}); }
+function showVipCode(){ document.getElementById('vipBox').style.display='block'; document.getElementById('vipBox').scrollIntoView({behavior:'smooth'}); document.getElementById('vipCodeInput').focus(); }
+function checkVipCode(){
+  let c=document.getElementById('vipCodeInput').value.trim().toUpperCase();
+  let valid=["DEMONIA-999","DEMONIA-VIP1","DEMONIA-2026","THEMES-999","DEMONIA-8144","999VIP"];
+  if(valid.includes(c)){ pendingVipCode=c; document.getElementById('vipCodeMsg').innerText='✅ Code correct! Now press ENTER'; document.getElementById('vipEnterBtn').style.display='block'; }
+  else { document.getElementById('vipCodeMsg').innerText='❌ Wrong code. Send receipt on WhatsApp first.'; document.getElementById('vipEnterBtn').style.display='none'; alert('Wrong code. Send receipt on WhatsApp first.'); }
+}
+function enterVip(){
+  if(!pendingVipCode){ alert('Enter VIP Code first'); return; }
+  localStorage.setItem('demonia999_vip','yes'); isVIP=true; updateUI();
+  document.getElementById('vipBox').style.display='none';
+  alert('👑 VIP Unlocked! Unlimited downloads! You can now download 480p, 1080p & 4K and all VIP videos');
+}
+function unlockVip(){ checkVipCode(); }
+function addFav(btn){ favs++; localStorage.setItem('demonia999_favs',favs); updateUI(); btn.innerText='❤️ Added to Favorites'; alert('Added to Favorites'); }
+function searchVideos(){ let q=document.getElementById('searchInput').value.toLowerCase(); document.es(q)?'blfunction filterCat(cat,btn){ document.querll('.tabs button').forEach(b=>b.classList.remove('active')); btn.classList.add('active'document.querySelectorAll('.video-card').forEach(c=>{ if(cat==='all') c.style.display='block'c.style.display=c.dataset.cat.includes(cat)?'block':'none'; }); }
+function requestVideo(){ window.open("htt//2348144242140?text="+encodeURICoDEMONIA, I want to request a video. I am VIP: "+isVIP),"_blank"updateUI();
+if(!user){ setTimeout(openRegister,800); }
+</scrip<p id="download-msg"></p>
+<script>function showDownload() {
+  document.getElementById("doinnerText = "File starting download..."}
+</script>
+<</html</div>
+<div class="vip-banner">
+<h3>👑 GO VIP - ₦1,000 ONLY</h3>
+<p style="font-size:12px">✅ Unlimited Download✅ Unlock 480p, 1080p & 4K ✅ All Trendccess</p>rder:11px;width:100%;border-radius:20px;font-weight:bold;margin-top:8px">I PVIP Code</button>
+<div id="vipBox" style=lay:none;m12px;background:#111;padding:15px;border-radius:15px">
+<p style="font-size:13px">Stepend ₦1,000 tSmartCash <b>8026884664</b><br>Step 2: Send receipt on WhatsApp <b>02140</b><br>Step 3: Enter code below</p<input id="vipCodeInput" placeholder="Enter VIP Code MONIA-999style="width:100%;padding:11px;bord:10px;border:none;background:#222;color:#fff;margin:8px 0"<button onclick="checkVhite;border:none;padding:12px;width:100%;border-radius:20ght:bold">ENTER CODEbutton>
+<p id="vipCodeMsg" style="font-size:13px;color:#FFD700;margipx"></<button id="vipEnterBtn" onclick="ente"style="background:#FFD700;color:#000;border:none;padding:14h:100%;border-radius:20px;font-weight:bold;display:none;margin-top:8px">ENTER ➡️</button>
+</div>
+</div>
+<div class="search"><input id="searchInput" onkeyup="searchVideos()" placeholder="Search anything... e.g Anime, Nollywood, Ronaldo, K-Drama"></div>
+<div class="tabs">
+<button class="active" onclick="filterCat('all',this)">All 🔥</button>
+<button onclick="filterCat('trending',this)">🔥 Trending</button>
+<button onclick="filterCat('movies',this)">🎬 Movies</button>
+<button onclick="filterCat('anime',this)">💙 Anime</button>
+<button onclick="filterCat('cartoon',this)">🧒 Cartoons</button>
+<button onclick="filterCat('nollywood',this)">🇳🇬 Nollywood</button>
+<button onclick="filterCat('kdrama',this)">🇰🇷 K-Drama</button>
+<button onclick="filterCat('football',this)">⚽ Football</button>
+<button onclick="filterCat('music',this)">🎵 Music</button>
+<button onclick="filterCat('comedy',this)">😂 Comedy</button>
+<button onclick="filterCat('vip',this)">👑 VIP</button>
+</div>
+<div class="section">🔥 Trending This Week</div>
+<div class="grid" id="videoGrid">
+<div class="card video-card" data-cat="cartoon"><video controls poster="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?w=800" src="https://storage.googleapis.com/gtv-videos-bucket/sample/BigBuckBunny.mp4"></video><div class="info"><h3>tegwolo - Trending cartoon</h3><p>cartoon• ⭐ 8.5 <span class="badge b-trend">TRENDING #1</span><span class="badge b-free">FREE 360p</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-green" onclick="dl(this,'Big Buck Bunny')">⬇ Download - 360p</button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+<div class="card video-card" data-cat="cartoon">=<iframe width="100%" height="220" src="https://www.youtube.com/embed/60an7LVUQY0" frameborder="0" allowfullscreen></iframe><div class="info"></h3>monster family - VIP cartoon</h3><p>cartoon • ⭐ 9.1 <span class="badge b-vip">VIP</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-gold" onclick="dlVIP(this,'Anime Dream')">🔒`<a href="monster family.mp4" download="Monster Family.mp4" onclick="showDownload()">VIP Download - 360p</a>` </button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+<div class="card video-card" data-cat="nollywood movies"><video controls poster="https://images.unsplash.com/photo-1594909122845-11baa439b7bf?w=800" src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4"></video><div class="info"><h3>Lagos Love - Nollywood</h3><p>Nollywood • Drama • ⭐ 8.2 <span class="badge b-new">NEW</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-green" onclick="dl(this,'Lagos Love')">⬇ Download - 360p</button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+<div class="card video-card" data-cat="kdrama vip"><video controls poster="https://images.unsplash.com/photo-1519681393784-d120267933ba?w=800" src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerEscapes.mp4"></video><div class="info"><h3>Seoul Love Story - K-Drama</h3><p>K-Drama • Romance • ⭐ 9.0 <span class="badge b-vip">VIP</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-gold" onclick="dlVIP(this,'Seoul Love Story')">🔒 VIP Download - 360p</button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+<div class="card video-card" data-cat="football trending"><video controls poster="https://images.unsplash.com/photo-1579952363873-27f3bade9f55?w=800" src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerFun.mp4"></video><div class="info"><h3>Best Goals 2026 - Football Highlights</h3><p>Football • Highlights • ⭐ 9.3 <span class="badge b-trend">TRENDING</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-green" onclick="dl(this,'Best Goals 2026')">⬇ Download - 360p</button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+<div class="card video-card" data-cat="cartoon"><video controls poster="https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?w=800" src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerJoyrides.mp4"></video><div class="info"><h3>Funny Cartoons For Kids</h3><p>Cartoon • Kids • ⭐ 8.0 <span class="badge b-free">FREE 360p</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-green" onclick="dl(this,'Funny Cartoons')">⬇ Download - 360p</button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+<div class="card video-card" data-cat="music trending"><video controls poster="https://images.unsplash.com/photo-1493225457124-a3eb161ffa5f?w=800" src="https://storage.googleapis.com/gtv-videos-bucket/sample/ForBiggerMeltdowns.mp4"></video><div class="info"><h3>Afrobeats Hits - Music Video</h3><p>Music • Afrobeats • ⭐ 8.8 <span class="badge b-trend">TRENDING</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-green" onclick="dl(this,'Afrobeats Hits')">⬇ Download - 360p</button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+<div class="card video-card" data-cat="comedy vip"><video controls poster="https://images.unsplash.com/photo-1527224538127-2104bb71c51b?w=800" src="https://storage.googleapis.com/gtv-videos-bucket/sample/Sintel.mp4"></video><div class="info"><h3>Naija Comedy Skits - Best Of</h3><p>Comedy • Naija • ⭐ 8.9 <span class="badge b-vip">VIP</span></p><div class="quality"><button class="active" onclick="setQ(this,'360p')">360p</button><button onclick="setQ(this,'480p')">480p 🔒</button><button onclick="setQ(this,'1080p')">1080p 🔒</button><button onclick="setQ(this,'4K')">4K 🔒</button></div><button class="download btn-gold" onclick="dlVIP(this,'Naija Comedy')">🔒 VIP Download - 360p</button><button class="fav" onclick="addFav(this)">❤️ Add to Favorites</button></div></div>
+</div>
+<div style="background:#1a1a1a;margin:15px;padding:20px;border-radius:20px;text-align:center">
+<h3>🎬 Can't Find Your Video?</h3>
+<p style="color:#aaa;font-size:13px;margin:8px 0">VIP users can request any movie, anime, or series</p>
+<button onclick="requestVideo()" style="background:#FFD700;border:none;padding:12px 20px;border-radius:20px;font-weight:bold">📲 Request Video on WhatsApp 08144242140</button>
+</div>
+<p style="text-align:center;color:#777;font-size:11px;padding:20px">DEMONIA 999 © 2026 • Only upload videos you own or have permission to share.<br>Replace sample videos with your own videos.</p>
+<div class="modal" id="registerModal"><div class="modal-box"><h2>👹 DEMONIA 999</h2><p style="color:#aaa;font-size:12px">Register first or Login to enter</p>
+<div style="display:flex;gap:8px"><button style="background:#FFD700;flex:1" onclick="showRegisterTab()">REGISTER</button><button style="background:#ff004c;color:#fff;flex:1" onclick="showLoginTab()">LOGIN</button></div>
+<div id="registerTab">
+<p style="color:#aaa;font-size:12px;margin-top:10px">REGISTER - Username + Password only</p>
+<input id="regName" placeholder="Username">
+<input id="regPass" type="password" placeholder="Password">
+<button style="background:#FFD700" onclick="doRegister()">REGISTER</button>
+<p id="regMsg" style="font-size:12px;color:#FFD700"></p>
+<button id="regEnterBtn" style="background:#00c853;color:#fff;display:none" onclick="enterSite()">ENTER ➡️</button>
+</div>
+<div id="loginTab" style="display:none">
+<p style="color:#aaa;font-size:12px;margin-top:10px">LOGIN - Password only</p>
+<input id="loginPass" type="password" placeholder="Password">
+<button style="background:#ff004c;color:#fff" onclick="doLogin()">LOGIN</button>
+<p id="loginMsg" style="font-size:12px;color:#FFD700"></p>
+<button id="loginEnterBtn" style="background:#00c853;color:#fff;display:none" onclick="enterSite()">ENTER ➡️</button>
+</div>
+<button style="background:#222;color:white" onclick="closeModal()">Close</button></div></div>
+<script>
+let isVIP = localStorage.getItem('demonia999_vip') === 'yes';
+let user = localStorage.getItem('demonia999_user');
+let favs = parseInt(localStorage.getItem('demonia999_favs')||'0');
+let dlCount = parseInt(localStorage.getItem('demonia999_dl')||'0');
+let FREE_LIMIT = 20;
+let pendingVipCode = '';
+function updateUI(){
+  document.getElementById('vipStatus').innerText = isVIP ? 'Status: 👑 VIP ACTIVE - Unlimited Downloads - 480p, 1080p & 4K Unlocked' : 'Status: FREE USER - 360p Only - 20 Downloads Only';
+  if(user) document.getElementById('userBtn').innerText = 'Hi, ' + user;
+  document.getElementById('favCount').innerText = '❤️ My Favorites: ' + favs;
+  let dlEl = document.getElementById('dlCount');
+  if(dlEl) dlEl.innerText = isVIP ? '⬇ Downloads Used: ' + dlCount + ' - VIP Unlimited ♾️' : '⬇ Downloads Used: ' + dlCount + ' / 20 - FREE';
+}
+function openRegister(){ document.getElementById('registerModal').style.display='flex'; showRegisterTab(); }
+function closeModal(){ document.getElementById('registerModal').style.display='none'; }
+function showRegisterTab(){ document.getElementById('registerTab').style.display='block'; document.getElementById('loginTab').style.display='none'; }
+function showLoginTab(){ document.getElementById('loginTab').style.display='block'; document.getElementById('registerTab').style.display='none'; }
+function doRegister(){
+  let n=document.getElementById('regName').value.trim(); let p=document.getElementById('regPass').value.trim();
+  if(!n||!p){ alert('Enter username and password'); return; }
+  localStorage.setItem('demonia999_user',n); localStorage.setItem('demonia999_pass',p); user=n; updateUI();
+  document.getElementById('regMsg').innerText = '✅ Registered! Now press ENTER';
+  document.getElementById('regEnterBtn').style.display='block';
+}
+function doLogin(){
+  let p=document.getElementById('loginPass').value.trim();
+  let savedPass=localStorage.getItem('demonia999_pass');
+  if(!savedPass){ alert('No account yet. Press REGISTER first'); showRegisterTab(); return; }
+  if(p===savedPass){
+    closeModal();
+    updateUI();
+    alert('Welcome ' + user + '! You are inside DEMONIA 👹');
+  } else { alert('❌ Wrong password'); }
+}
+function enterSite(){
+  closeModal();
+  alert('Welcome '+(user||'Guest')+'! You are inside DEMONIA 👹');
+}
+function setQ(btn,q){
+  let card=btn.closest('.card'); card.querySelectorAll('.quality button').forEach(b=>b.classList.remove('active')); btn.classList.add('active');
+  let dlBtn=card.querySelector('.download'); let isVipBtn=dlBtn.innerText.includes('VIP');
+  let label = q;
+  if(!isVIP && q!=='360p'){ label = q + ' 🔒 VIP'; }
+  dlBtn.innerText=(isVipBtn?'🔒 VIP Download - ':'⬇ Download - ')+label;
+  if(!isVIP && q!=='360p'){ alert(q+' is VIP only. Pay ₦1,000 to SmartCash 8026884664 to unlock 480p, 1080p & 4K.'); showVip(); }
+}
+function checkLogin(){ if(!user){ alert('Please Register first'); openRegister(); return false; } return true; }
+function checkLimit(){
+  if(isVIP) return true;
+  if(dlCount >= FREE_LIMIT){ alert('You have used your 20 FREE downloads! Go VIP for Unlimited. Pay ₦1,000 to SmartCash 8026884664'); showVip(); return false; }
+  return true;
+}
+function dl(btn,name){
+  if(!checkLogin()) return;
+  if(!checkLimit()) return;
+  let qRaw=btn.closest('.card').querySelector('.quality button.active').innerText;
+  let q=qRaw.replace(' 🔒','').replace(' 🔒 VIP','').trim();
+  if(!isVIP && q!=='360p'){ alert(q+' is VIP only. Pay ₦1,000 to SmartCash 8026884664'); showVip(); return; }
+  dlCount++; localStorage.setItem('demonia999_dl',dlCount); updateUI();
+  let v=btn.closest('.card').querySelector('video'); let a=document.createElement('a'); a.href=v.src; a.download=name+'-'+q+'.mp4'; a.target='_blank'; a.click(); alert('Downloading '+name+' in '+q+' - '+(isVIP?'VIP Unlimited':'Left: '+(FREE_LIMIT-dlCount)+' free downloads'));
+}
+function dlVIP(btn,name){ if(!checkLogin()) return; if(!isVIP){ alert('VIP only. Pay ₦1,000 to SmartCash 8026884664'); showVip(); return; } dl(btn,name); }
+function showVip(){ document.getElementById('vipBox').style.display='block'; document.getElementById('vipBox').scrollIntoView({behavior:'smooth'}); }
+function showVipCode(){ document.getElementById('vipBox').style.display='block'; document.getElementById('vipBox').scrollIntoView({behavior:'smooth'}); document.getElementById('vipCodeInput').focus(); }
+function checkVipCode(){
+  let c=document.getElementById('vipCodeInput').value.trim().toUpperCase();
+  let valid=["DEMONIA-999","DEMONIA-VIP1","DEMONIA-2026","THEMES-999","DEMONIA-8144","999VIP"];
+  if(valid.includes(c)){ pendingVipCode=c; document.getElementById('vipCodeMsg').innerText='✅ Code correct! Now press ENTER'; document.getElementById('vipEnterBtn').style.display='block'; }
+  else { document.getElementById('vipCodeMsg').innerText='❌ Wrong code. Send receipt on WhatsApp first.'; document.getElementById('vipEnterBtn').style.display='none'; alert('Wrong code. Send receipt on WhatsApp first.'); }
+}
+function enterVip(){
+  if(!pendingVipCode){ alert('Enter VIP Code first'); return; }
+  localStorage.setItem('demonia999_vip','yes'); isVIP=true; updateUI();
+  document.getElementById('vipBox').style.display='none';
+  alert('👑 VIP Unlocked! Unlimited downloads! You can now download 480p, 1080p & 4K and all VIP videos');
+}
+function unlockVip(){ checkVipCode(); }
+function addFav(btn){ favs++; localStorage.setItem('demonia999_favs',favs); updateUI(); btn.innerText='❤️ Added to Favorites'; alert('Added to Favorites'); }
+function searchVideos(){ let q=document.getElementById('searchInput').value.toLowerCase(); document.querySelectorAll('.video-card').forEach(c=>{ c.style.display=c.innerText.toLowerCase().includes(q)?'block':'none'; }); }
+function filterCat(cat,btn){ document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active')); btn.classList.add('active'); document.querySelectorAll('.video-card').forEach(c=>{ if(cat==='all') c.style.display='block'; else c.style.display=c.dataset.cat.includes(cat)?'block':'none'; }); }
+function requestVideo(){ window.open("https://wa.me/2348144242140?text="+encodeURIComponent("Hi DEMONIA, I want to request a video. I am VIP: "+isVIP),"_blank"); }
+updateUI();
+if(!user){ setTimeout(openRegister,800); }
+</script>
+<p id="download-msg"></p>
+<script>
+function showDownload() {
+  document.getElementById("download-msg").innerText = "File starting download...";
+}
+</script>
+</body>
+</html>
