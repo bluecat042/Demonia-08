@@ -48,6 +48,7 @@ header button{background:#FFD700;border:none;padding:8px 14px;border-radius:20px
 <p id="vipStatus" style="color:#FFD700;font-weight:bold">Status: FREE USER - 360p Only</p>
 <p id="dlCount" style="color:#fff;font-size:12px">⬇ Downloads Used: 0 / 20 - FREE</p>
 <p id="favCount" style="color:#fff;font-size:12px">❤️ My Favorites: 0</p>
+<p id="welcomeName" style="color:#FFD700;font-size:16px;font-weight:bold"></p>
 </div>
 <div class="vip-banner">
 <h3>👑 GO VIP - ₦1,000 ONLY</h3>
@@ -141,14 +142,6 @@ function doLogin(){
     closeModal();
     updateUI();
     alert('Welcome ' + user + '! You are inside DEMONIA 👹');
-  } else { alert('❌ Wrong password'); }
-}
-  let p=document.getElementById('loginPass').value.trim();
-  let savedPass=localStorage.getItem('demonia999_pass');
-  if(!savedPass){ alert('No account yet. Press REGISTER first'); showRegisterTab(); return; }
-  if(p===savedPass){
-    document.getElementById('loginMsg').innerText = '✅ Correct! Now press ENTER';
-    document.getElementById('loginEnterBtn').style.display='block';
   } else { alert('❌ Wrong password'); }
 }
 function enterSite(){
