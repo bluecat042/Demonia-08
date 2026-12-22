@@ -160,7 +160,7 @@ function setQ(btn,q){
   dlBtn.innerText=(isVipBtn?'🔒 VIP Download - ':'⬇ Download - ')+label;
   if(!isVIP && q!=='360p'){ alert(q+' is VIP only. Pay ₦1,000 to SmartCash 8026884664 to unlock 480p, 1080p & 4K.'); showVip(); }
 }
-function checkLogin(){ if(!user){ alert('Please Register first'); openRegister(); return false; } return true; }
+function checkLogin(){ if(!user){ alert('Please Register first'); ; return false; } return true; }
 function checkLimit(){
   if(isVIP) return true;
   if(dlCount >= FREE_LIMIT){ alert('You have used your 20 FREE downloads! Go VIP for Unlimited. Pay ₦1,000 to SmartCash 8026884664'); showVip(); return false; }
