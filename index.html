@@ -113,6 +113,13 @@ header button{background:#FFD700;border:none;padding:8px 14px;border-radius:20px
 </div>
 <button style="background:#222;color:white" onclick="closeModal()">Close</button></div></div>
 <script>
+let lastSeen = localStorage.getItem('lastSeen');
+let now = Date.now();
+if(lastSeen && (now - lastSeen) > 14*24*60*60*1000){
+  localStorage.removeItem('spicy_user');
+  localStorage.removeItem('spicy_pass');
+}
+localStorage.setItem('lastSeen', now); 
 let isVIP = localStorage.getItem('demonia999_vip') === 'yes';
 let user = localStorage.getItem('demonia999_user');
 let favs = parseInt(localStorage.getItem('demonia999_favs')||'0');
