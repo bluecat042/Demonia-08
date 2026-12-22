@@ -117,7 +117,7 @@ let lastSeen = localStorage.getItem('lastSeen');
 let now = Date.now();
 if(lastSeen && (now - lastSeen) > 14*24*60*60*1000){
   localStorage.removeItem('demonia999_user');
-  localStorage.removeItem('spicy_pass');
+  localStorage.removeItem('demonia999_pass');
 }
 localStorage.setItem('lastSeen', now); 
 let isVIP = localStorage.getItem('demonia999_vip') === 'yes';
