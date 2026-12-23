@@ -402,6 +402,31 @@ if(!user){ setTimeout(openRegister,800); }
 function showDownload() {
   document.getElementById("download-msg").innerText = "File starting download...";
 }
+</script> 
+<style>
+.video-card[data-cat="movies vip"]{display:none !important}
+body.vip-unlocked .video-card[data-cat="movies vip"]{display:block !important}
+</style>
+
+<script>
+// Change DEMONIA123 to your real VIP code
+var VIP_CODE = "DEMONIA123";
+
+function unlockVIP(){
+  var code = document.getElementById("vipInput").value;
+  if(code === VIP_CODE){
+    localStorage.setItem("vip_unlocked","yes");
+    document.body.classList.add("vip-unlocked");
+    alert("VIP Unlocked! You can now see VIP videos");
+  } else {
+    alert("Wrong code. Pay to get VIP code");
+  }
+}
+
+// When page loads, if they already unlocked before, keep it unlocked
+if(localStorage.getItem("vip_unlocked")==="yes"){
+  document.body.classList.add("vip-unlocked");
+}
 </script>
 </body>
 </html>
