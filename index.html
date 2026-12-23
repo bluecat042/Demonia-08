@@ -55,7 +55,12 @@ header button{background:#FFD700;border:none;padding:8px 14px;border-radius:20px
 <div class="vip-banner">
 <h3>👑 GO VIP - ₦1,000 ONLY</h3>
 <p style="font-size:12px">✅ Unlimited streaming ✅ Unlock 480p, 1080p & 4K ✅ All Trending ✅ No Ads ✅ Request Any Video ✅ Early Access</p>
-
+<button style="border-radius:20px;font-weight:bold;margin-top:8px">Pay With Opay 8032441800</button>
+<button onclick="checkVipCode()" style="border-radius:20px;font-weight:bold;margin-top:8px">I Paid - Enter VIP Code</button>
+<p style="padding-top:8px">Step 1: Pay to Opay <b>08144242140</b><br>Step 2: Screenshot proof<br>Step 3: Enter code below</p>
+<input id="vipCodeInput" placeholder="Enter VIP Code" style="padding:11px;border-radius:10px;border:none;background:#222;color:#fff;margin:8px 0;width:100%">
+<div id="vipMsg"></div>
+<button onclick="checkVipCode()" style="padding:11px;width:100%;border-radius:20px;font-weight:bold">ENTER CODE</button>
 <button id="vipEnterBtn" onclick="enterVip()" style="background:#FFD700;color:#000;border:none;padding:14px;width:100%;border-radius:20px;font-weight:bold;display:none;margin-top:8px">ENTER ➡️</button>
 </div>
 </div>
@@ -64,11 +69,10 @@ header button{background:#FFD700;border:none;padding:8px 14px;border-radius:20px
 <button class="active" onclick="filterCat('all',this)">All 🔥</button>
 <button onclick="filterCat('trending',this)">🔥 Trending</button>
 <button onclick="filterCat('movies',this)">🎬 Movies</button>
-<button onclick="filterCat('anime',this)">💙 Anime</button>
 <button onclick="filterCat('cartoon',this)">🧒 Cartoons</button>
 <button onclick="filterCat('nollywood',this)">🇳🇬 Nollywood</button>
 <button onclick="filterCat('kdrama',this)">🇰🇷 K-Drama</button>
-<button onclick="filterCat('football',this)">⚽ Football</button>
+<button onclick="filterCat('football',this)">😈horror</button>
 <button onclick="filterCat('music',this)">🎵 Music</button>
 <button onclick="filterCat('comedy',this)">😂 Comedy</button>
 <button onclick="filterCat('vip',this)">👑 VIP</button>
