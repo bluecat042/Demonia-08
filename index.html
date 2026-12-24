@@ -46,7 +46,7 @@ header button{background:#FFD700;border:none;padding:8px 14px;border-radius:20px
 <header><h1>DEMONIA 999 👹</h1><button onclick="document.getElementById('registerModal').style.display='flex';document.getElementById('registerTab').style.display='block';document.getElementById('loginTab').style.display='none'" id="userBtn">Register</button></header>
 <div class="hero">
 <h2>🎬 Movies • Nollywood<br>K-drama • Music • Comedy</h2>
-<p>Register to download • FREE = 360p ONLY, 0 Downloads Only • VIP = 480p + 1080p + 4K, Unlimited</p>
+<p>Register to stream now• FREE = 360p ONLY, 0 streaming only • VIP = 480p + 1080p + 4K, Unlimited</p>
 <p id="vipStatus" style="color:#FFD700;font-weight:bold">Status: FREE USER - 360p Only</p>
 <p id="dlCount" style="color:#fff;font-size:12px">⬇ Downloads Used: 0 / 0 - FREE</p>
 <p id="favCount" style="color:#fff;font-size:12px">❤️ My Favorites: 0</p>
@@ -57,14 +57,13 @@ header button{background:#FFD700;border:none;padding:8px 14px;border-radius:20px
 <p style="font-size:12px">✅ Unlimited streaming ✅ Unlock 480p, 1080p & 4K ✅ All Trending ✅ No Ads ✅ Request Any Video ✅ Early Access</p>
 <button style="border-radius:20px;font-weight:bold;margin-top:8px">Pay With Opay 8032441800</button>
 <button onclick="checkVipCode()" style="border-radius:20px;font-weight:bold;margin-top:8px">I Paid - Enter VIP Code</button>
-<p style="padding-top:8px">Step 1: Pay to Opay <b>08144242140</b><br>Step 2: Screenshot proof<br>Step 3: Enter code below</p>
+<p style="padding-top:8px">Step 1: Pay to Opay <b>08032441800</b><br>Step 2: Screenshot proof and send on whatsapp<br>Step 3: Enter code below</p>
 <input id="vipCodeInput" placeholder="Enter VIP Code" style="padding:11px;border-radius:10px;border:none;background:#222;color:#fff;margin:8px 0;width:100%">
 <div id="vipMsg"></div>
-<button onclick="checkVipCode()" style="padding:11px;width:100%;border-radius:20px;font-weight:bold">ENTER CODE</button>
 <button id="vipEnterBtn" onclick="enterVip()" style="background:#FFD700;color:#000;border:none;padding:14px;width:100%;border-radius:20px;font-weight:bold;display:none;margin-top:8px">ENTER ➡️</button>
 </div>
 </div>
-<div class="search"><input id="searchInput" onkeyup="searchVideos()" placeholder="Search anything... e.g Anime, Nollywood, Ronaldo, K-Drama"></div>
+<div class="search"><input id="searchInput" onkeyup="searchVideos()" placeholder="Search anything... e.g movies, Nollywood, K-Drama"></div>
 <div class="tabs">
 <button class="active" onclick="filterCat('all',this)">All 🔥</button>
 <button onclick="filterCat('trending',this)">🔥 Trending</button>
