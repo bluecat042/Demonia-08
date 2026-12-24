@@ -145,7 +145,7 @@ function filterCat(cat,btn){document.querySelectorAll('.tabs button').forEach(b=
 function requestVideo(){window.open("https://wa.me/2348144242140?text="+encodeURIComponent("Hi DEMONIA, I want to request a video. I am VIP: "+isVIP),"_blank")}
 updateUI();
 if(!user)setTimeout(openRegister,800);
-</script>
+</script
 <style>
 .thumb{position:relative;cursor:pointer;background:#000}
 .thumb img{width:100%;height:220px;object-fit:cover;display:block}
@@ -163,5 +163,39 @@ document.querySelectorAll('.video-card iframe').forEach(function(f){
   f.replaceWith(d);
 });
 </script>
+ <script>
+var currentCat='all';
+document.querySelectorAll('.video-card').forEach(function(c){
+  if(getComputedStyle(c).display=='none') c.dataset.vipHidden='1';
+  if(c.innerText.toLowerCase().includes('lily')) c.dataset.cat='horror vip';
+});
+function applyFilter(){
+  var input=document.querySelector('input[type="search"],input[placeholder*="earch"]');
+  var q=input?input.value.toLowerCase().trim():'';
+  document.querySelectorAll('.video-card').forEach(function(c){
+    var cats=(c.dataset.cat||'').toLowerCase().split(' ');
+    var title=c.querySelector('h3')?c.querySelector('h3').innerText.toLowerCase():'';
+    var okCat=(currentCat=='all'||currentCat=='trending'||cats.includes(currentCat));
+    var okSearch=(q==''||title.includes(q));
+    c.style.display=(okCat&&okSearch&&!c.dataset.vipHidden)?'':'none';
+  });
+}
+document.addEventListener('input',function(e){
+  if(e.target.matches('input[type="search"],input[placeholder*="earch"]')){
+    setTimeout(applyFilter,50);
+  }
+},true);
+document.addEventListener('click',function(e){
+  var b=e.target.closest('button,.cat-btn,.filter-btn,a');
+  if(!b) return;
+  var t=b.innerText.toLowerCase().trim();
+  var map={'all':'all','trending':'all','movies':'movie','movie':'movie','cartoon':'cartoon','cartoons':'cartoon','nollywood':'nollywood','horror':'horror','k-drama':'kdrama','k drama':'kdrama','kdrama':'kdrama','football':'football','music':'music','vip':'vip','👑 vip':'vip'};
+  if(map[t]!==undefined && !b.closest('.video-card')){
+    e.preventDefault(); e.stopPropagation();
+    currentCat=map[t];
+    setTimeout(applyFilter,50);
+  }
+},true);
+</script> 
 </body>
 </html>
