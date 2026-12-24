@@ -162,6 +162,27 @@ document.querySelectorAll('.video-card iframe').forEach(function(f){
   };
   f.replaceWith(d);
 });
+  <script>
+var curCat='all';
+function doFilter(){
+  var q=document.getElementById('searchInput').value.toLowerCase().trim();
+  document.querySelectorAll('.video-card').forEach(function(c){
+    var cats=(c.dataset.cat||'').toLowerCase().split(' ');
+    if(cats.includes('movie')) cats.push('movies');
+    if(c.innerText.toLowerCase().includes('lily')) cats=['horror','vip'];
+    var okCat=(curCat=='all'||cats.includes(curCat));
+    var okSearch=(q==''||c.innerText.toLowerCase().includes(q));
+    c.style.display=(okCat&&okSearch)?'':'none';
+  });
+}
+window.filterCat=function(cat,btn){
+  curCat=cat;
+  document.querySelectorAll('.tabs button').forEach(function(b){b.classList.remove('active')});
+  if(btn) btn.classList.add('active');
+  doFilter();
+};
+window.searchVideos=function(){ doFilter(); };
+</script>
 </script>
 </body>
 </html>
