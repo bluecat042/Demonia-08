@@ -145,7 +145,7 @@ function filterCat(cat,btn){document.querySelectorAll('.tabs button').forEach(b=
 function requestVideo(){window.open("https://wa.me/2348144242140?text="+encodeURIComponent("Hi DEMONIA, I want to request a video. I am VIP: "+isVIP),"_blank")}
 updateUI();
 if(!user)setTimeout(openRegister,800);
-</script
+</script>
 <style>
 .thumb{position:relative;cursor:pointer;background:#000}
 .thumb img{width:100%;height:220px;object-fit:cover;display:block}
@@ -162,7 +162,14 @@ document.querySelectorAll('.video-card iframe').forEach(function(f){
   };
   f.replaceWith(d);
 });
+</script>
   <script>
+document.querySelectorAll('body *').forEach(function(e){
+  if(e.children.length==0 && e.innerText && e.innerText.includes('.thumb')) e.remove();
+});
+[...document.body.childNodes].forEach(function(n){
+  if(n.nodeType==3 && n.textContent.includes('.thumb')) n.remove();
+});
 var curCat='all';
 function doFilter(){
   var q=document.getElementById('searchInput').value.toLowerCase().trim();
@@ -182,7 +189,6 @@ window.filterCat=function(cat,btn){
   doFilter();
 };
 window.searchVideos=function(){ doFilter(); };
-</script>
 </script>
 </body>
 </html>
