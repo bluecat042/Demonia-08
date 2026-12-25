@@ -156,5 +156,87 @@ document.querySelectorAll('.video-card iframe').forEach(function(f){
   f.replaceWith(d);
 });
 </script>
+<script>
+let curCat='all';
+let shorts=[
+ {t:'@Tom_surf',id:'y1t6B0LwAtI'},
+ {t:'@Zorqivo-q7z',id:'eR4nW6vnVEY'},
+ {t:'heart warming gym moments',id:'SPr8JQyq-HE'},
+ {t:'funny trend 67',id:'ZsbKHn75NrM'},
+ {t:'competitive eating fails',id:'0qogqCz7rjU'}
+];
+
+let style=document.createElement('style');
+style.textContent=`
+#shortsShelf{margin:14px 0}
+#shortsShelf h2{color:#fff;margin:0 0 10px 4px;font-size:20px}
+#shortsRow{display:flex;gap:10px;overflow-x:auto;padding-bottom:8px}
+.short-card{min-width:140px;width:140px;background:#1a1a1a;border-radius:12px;overflow:hidden;cursor:pointer;position:relative}
+.short-card img,.short-card iframe{width:140px;height:248px;object-fit:cover;display:block;border:0}
+.short-card p{color:#fff;margin:6px;font-size:13px}
+.vip-badge{position:absolute;top:6px;left:6px;background:gold;color:#000;font-weight:bold;font-size:11px;padding:3px 7px;border-radius:20px}
+`;
+document.head.appendChild(style);
+
+let shelf=document.createElement('div');
+shelf.id='shortsShelf';
+shelf.innerHTML='<h2>🔥 Shorts</h2><div id="shortsRow"></div>';
+let firstCard=document.querySelector('.video-card');
+if(firstCard) firstCard.parentNode.parentNode.insertBefore(shelf,firstCard.parentNode);
+
+let row=document.getElementById('shortsRow');
+shorts.forEach(s=>{
+  let d=document.createElement('div');
+  d.className='short-card';
+  d.innerHTML=`<span class="vip-badge">🔒 VIP</span><img src="https://i.ytimg.com/vi/${s.id}/hqdefault.jpg"><p>${s.t}</p>`;
+  d.onclick=function(){
+    if(!document.body.classList.contains('vip-unlocked')){
+      alert('This Short is for VIP only. Pay and enter your VIP code to unlock.');
+      let v=document.getElementById('vipBox');
+      if(v)v.scrollIntoView({behavior:'smooth'});
+      return;
+    }
+    d.innerHTML=`<iframe src="https://www.youtube.com/embed/${s.id}?autoplay=1&rel=0" allow="autoplay; encrypted-media" allowfullscreen></iframe><p>${s.t}</p>`;
+  };
+  row.appendChild(d);
+});
+
+function doFilter(){
+  let q=(document.getElementById('searchInput').value||'').toLowerCase().trim();
+  document.querySelectorAll('.video-card').forEach(c=>{
+    let cats=(c.dataset.cat||'').toLowerCase().split(/\s+/);
+    let okCat=curCat=='all'||cats.includes(curCat)||cats.includes(curCat.replace(/s$/,''));
+    let okSearch=!q||c.innerText.toLowerCase().includes(q);
+    c.style.setProperty('display',(okCat&&okSearch)?'block':'none','important');
+  });
+  shelf.style.display=((curCat=='all'||curCat=='shorts')&&!q)?'block':'none';
+}
+window.filterCat=function(cat,btn){
+  curCat=cat;
+  document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));
+  if(btn)btn.classList.add('active');
+  doFilter();
+};
+window.searchVideos=function(){doFilter();};
+
+function hideVipBoxes(){
+  ['vipBox','vipCodeBox'].forEach(id=>{
+    let e=document.getElementById(id);
+    if(e)e.style.setProperty('display','none','important');
+  });
+  document.querySelectorAll('.vip-badge').forEach(b=>b.remove());
+}
+if(localStorage.getItem('vipUnlocked')=='yes'){
+  document.body.classList.add('vip-unlocked');
+  hideVipBoxes();
+}
+setInterval(function(){
+  if(document.body.classList.contains('vip-unlocked')){
+    localStorage.setItem('vipUnlocked','yes');
+    hideVipBoxes();
+  }
+},500);
+doFilter();
+</script>
 </body>
 </html>
