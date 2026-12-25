@@ -163,6 +163,43 @@ document.querySelectorAll('.video-card iframe').forEach(function(f){
   f.replaceWith(d);
 });
 </script>
-  
+<script>
+let curCat='all';
+function doFilter(){
+  let q=(document.getElementById('searchInput').value||'').toLowerCase().trim();
+  document.querySelectorAll('.video-card').forEach(c=>{
+    let cats=(c.dataset.cat||'').toLowerCase().split(/\s+/);
+    let okCat = curCat=='all' || cats.includes(curCat) || cats.includes(curCat.replace(/s$/,''));
+    let okSearch = !q || c.innerText.toLowerCase().includes(q);
+    c.style.setProperty('display',(okCat&&okSearch)?'block':'none','important');
+  });
+}
+window.filterCat=function(cat,btn){
+  curCat=cat;
+  document.querySelectorAll('.tabs button').forEach(b=>b.classList.remove('active'));
+  if(btn)btn.classList.add('active');
+  doFilter();
+};
+window.searchVideos=function(){doFilter();};
+
+function hideVipBoxes(){
+  let a=document.getElementById('vipBox');
+  let b=document.getElementById('vipCodeBox');
+  if(a)a.style.setProperty('display','none','important');
+  if(b)b.style.setProperty('display','none','important');
+}
+function checkUnlocked(){
+  if(document.body.classList.contains('vip-unlocked')){
+    localStorage.setItem('vipUnlocked','yes');
+    hideVipBoxes();
+  }
+}
+if(localStorage.getItem('vipUnlocked')=='yes'){
+  document.body.classList.add('vip-unlocked');
+  hideVipBoxes();
+}
+setInterval(checkUnlocked,500);
+doFilter();
+</script>
 </body>
 </html>
